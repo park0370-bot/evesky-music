@@ -1,0 +1,46 @@
+{
+  "synced_at": "2026-12-08T05:05:44+09:00",
+  "platforms_live": {
+    "youtube_mv": "https://www.youtube.com/watch?v=e8c9GYCGY_8",
+    "youtube_short": "https://www.youtube.com/shorts/DBgj-mlPvJE",
+    "instagram_reel": "https://www.instagram.com/eveskyai/reel/DgqKJsRKimo/",
+    "tiktok_video": "https://www.tiktok.com/@evesky119/video/7716644606477126932",
+    "hyperfollow": "https://distrokid.com/hyperfollow/evesky/--"
+  },
+  "realtime_youtube_stats": {
+    "main_mv": {
+      "video_id": "e8c9GYCGY_8"
+    },
+    "latest_short": {
+      "video_id": "DBgj-mlPvJE"
+    }
+  },
+  "tier_sync_targets": {
+    "tier1_shortform_3platforms": [
+      "youtube",
+      "instagram",
+      "tiktok"
+    ],
+    "tier2_portal_communities": [
+      "naver_blog",
+      "naver_clip",
+      "daum_cafe_evesky"
+    ],
+    "tier3_discovery_and_hub": [
+      "threads",
+      "pinterest",
+      "github_pages_seo_hub"
+    ]
+  },
+  "cross_block_kr": "▶ 유튜브 풀버전 MV (4K): https://www.youtube.com/watch?v=e8c9GYCGY_8\n▶ YouTube Shorts 하이라이트: https://www.youtube.com/shorts/DBgj-mlPvJE\n▶ Instagram Reels (@eveskyai): https://www.instagram.com/eveskyai/reel/DgqKJsRKimo/\n▶ TikTok (@evesky119): https://www.tiktok.com/@evesky119/video/7716644606477126932\n🎵 전 플랫폼 음원 스트리밍: https://distrokid.com/hyperfollow/evesky/--",
+  "threads_post_bundle": {
+    "main_text": "사랑하지만 결혼을 미룰 수밖에 없던 날...\n\"현아야, 우리 결혼 조금만 미룰 수 없을까?\"\n\n가사 한 줄에 멈춰 서게 되는 한국 서정 발라드 「가장 긴 시」 (evesky).\n여러분은 첫사랑을 떠올릴 때 가장 먼저 생각나는 장면이 있나요?",
+    "first_reply_links": "▶ 유튜브 풀버전 MV (4K): https://www.youtube.com/watch?v=e8c9GYCGY_8\n▶ YouTube Shorts 하이라이트: https://www.youtube.com/shorts/DBgj-mlPvJE\n▶ Instagram Reels (@eveskyai): https://www.instagram.com/eveskyai/reel/DgqKJsRKimo/\n▶ TikTok (@evesky119): https://www.tiktok.com/@evesky119/video/7716644606477126932\n🎵 전 플랫폼 음원 스트리밍: https://distrokid.com/hyperfollow/evesky/--"
+  },
+  "pinterest_pin_bundle": {
+    "title": "사랑하지만 결혼을 미룰 수밖에 없던 날 | 가장 긴 시 (The Longest Poem) - evesky 한국 서정 발라드 MV",
+    "description": "새벽에 혼자 듣기 좋은 한국 서정 발라드 「가장 긴 시 (The Longest Poem)」 by evesky. 한·영 가사 자막과 감성 뮤직비디오 풀버전을 유튜브에서 감상하세요. #가장긴시 #한국발라드 #서정발라드 #새벽감성 #KoreanBallad #evesky",
+    "destination_url": "https://www.youtube.com/watch?v=e8c9GYCGY_8",
+    "image_4x5": "D:\\111\\data\\promo_hub\\flywheel\\multi_ratio\\lp_hook01_dialogue_winner_4x5.jpg"
+  }
+}
