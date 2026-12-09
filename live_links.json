@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-10T00:13:06+09:00",
+  "synced_at": "2026-12-10T06:16:17+09:00",
   "platforms_live": {
     "youtube_mv": "https://www.youtube.com/watch?v=e8c9GYCGY_8",
     "youtube_short": "https://www.youtube.com/shorts/e8c9GYCGY_8",
@@ -10,13 +10,13 @@
   "realtime_youtube_stats": {
     "main_mv": {
       "video_id": "e8c9GYCGY_8",
-      "views": 257,
+      "views": 258,
       "likes": 0,
       "comments": 1
     },
     "latest_short": {
       "video_id": "e8c9GYCGY_8",
-      "views": 257,
+      "views": 258,
       "likes": 0,
       "comments": 1
     }
