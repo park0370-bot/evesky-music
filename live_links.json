@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-12T06:17:08+09:00",
+  "synced_at": "2026-12-12T12:07:51+09:00",
   "default_language": "en",
   "platforms_live": {
     "youtube_mv_en": "https://www.youtube.com/watch?v=aCNgmuxch6U",
@@ -11,18 +11,18 @@
     "muze_domestic_5stores": "https://www.muzeplatform.com/links/8800432811029/",
     "melon_url": null,
     "genie_url": null,
-    "domestic_released": false
+    "domestic_released": true
   },
   "realtime_youtube_stats": {
     "main_mv": {
       "video_id": "e8c9GYCGY_8",
-      "views": 267,
+      "views": 268,
       "likes": 0,
       "comments": 1
     },
     "latest_short": {
       "video_id": "j_MHYuq4fQU",
-      "views": 113,
+      "views": 128,
       "likes": 1,
       "comments": 0
     }
