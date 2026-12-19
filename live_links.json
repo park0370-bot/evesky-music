@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-19T06:59:35.570Z",
+  "synced_at": "2026-12-19T08:28:00.612Z",
   "default_language": "en",
   "platforms_live": {
     "youtube_mv_en": "https://www.youtube.com/watch?v=L603mZdIqKA",
@@ -36,7 +36,26 @@
     "youtube_ost_mv_short": "https://www.youtube.com/shorts/_7BttG03nqI",
     "instagram_ost_mv_reel": "https://www.instagram.com/eveskyai/reel/DhHvM3aKDjK/",
     "tiktok_ost_mv_4min": "https://www.tiktok.com/@evesky119/video/7720905887967169813",
-    "daum_cafe_ost_mv_post": "https://m.cafe.daum.net/eveskymusic/Mtni/12"
+    "daum_cafe_ost_mv_post": "https://m.cafe.daum.net/eveskymusic/Mtni/12",
+    "youtube_4ep_1min_shorts": [
+      "https://www.youtube.com/shorts/ZCJ-61aOb74",
+      "https://www.youtube.com/shorts/0kza97vHaIs",
+      "https://www.youtube.com/shorts/aTXxpPi43Hk",
+      "https://www.youtube.com/shorts/1RzNkg0FKT4"
+    ],
+    "instagram_4ep_1min_reels": [
+      "https://www.instagram.com/eveskyai/reel/DhH46QDKV0L/",
+      "https://www.instagram.com/eveskyai/reel/DhH5Etnqtph/",
+      "https://www.instagram.com/eveskyai/reel/DhH5O5sKvRM/",
+      "https://www.instagram.com/eveskyai/reel/DhH5ZIlKOL4/"
+    ],
+    "tiktok_4ep_1min_shorts": [
+      "https://www.tiktok.com/@evesky119/video/7720927606496906497",
+      "https://www.tiktok.com/@evesky119/video/7720927756938431765",
+      "https://www.tiktok.com/@evesky119/video/7720927896545578261",
+      "https://www.tiktok.com/@evesky119/video/7720928075332029702"
+    ],
+    "daum_cafe_4ep_shorts_post": "https://m.cafe.daum.net/eveskymusic/Mtni/13"
   },
   "realtime_youtube_stats": {
     "main_mv": {
@@ -80,5 +99,11 @@
     "description": "공식 뮤직비디오 음원을 쓴 메인 테마 〈가장 긴 시〉, 청춘의 설렘을 담은 〈오늘의 축제〉, 준호의 말 못 한 마음을 담은 〈슬픈 우리 사랑아〉가 흐릅니다. 공개 예정(유튜브 @evesky24 · 인스타그램 @eveskyai · 틱톡 @evesky119 3플랫폼 순차 공개 예정)",
     "destination_url": "https://www.youtube.com/watch?v=uGc__X7vmgc",
     "image_4x5": "D:\\111\\data\\promo_hub\\flywheel\\multi_ratio\\lp_hook01_dialogue_winner_4x5.jpg"
+  },
+  "episode_titles": {
+    "ep1": "하늘이 무너지는 엄마의 고통",
+    "ep2": "지긋지긋한 산동네 깡패들",
+    "ep3": "첫사랑의 달콤함",
+    "ep4": "끈질긴 악연"
   }
 }
