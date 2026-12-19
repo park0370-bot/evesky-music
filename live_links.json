@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-18T18:29:40.408Z",
+  "synced_at": "2026-12-19T06:59:35.570Z",
   "default_language": "en",
   "platforms_live": {
     "youtube_mv_en": "https://www.youtube.com/watch?v=L603mZdIqKA",
@@ -17,7 +17,8 @@
     "youtube_drama_trailer_4min": "https://www.youtube.com/watch?v=uGc__X7vmgc",
     "youtube_shorts_all": [
       "https://www.youtube.com/shorts/GbGEcQiJcO4",
-      "https://www.youtube.com/shorts/-iRAEFhnXNY"
+      "https://www.youtube.com/shorts/-iRAEFhnXNY",
+      "https://www.youtube.com/shorts/1BlSFVcvbA4"
     ],
     "instagram_reels_all": [
       "https://www.instagram.com/eveskyai/reel/DhGX5qHKD1F/",
@@ -25,10 +26,17 @@
       "https://www.instagram.com/eveskyai/reel/DhGZF6iq0kK/"
     ],
     "tiktok_videos_all": [
+      "https://www.tiktok.com/@evesky119/video/7720710538421931284",
       "https://www.tiktok.com/@evesky119/video/7720709158051302677",
       "https://www.tiktok.com/@evesky119/video/7720709358174080277",
       "https://www.tiktok.com/@evesky119/video/7720709647933508885"
-    ]
+    ],
+    "daum_cafe_post": "https://m.cafe.daum.net/eveskymusic/Mtni/11",
+    "youtube_ost_mv_sad_our_love_4min": "https://www.youtube.com/watch?v=ZHIFeiFdbMo",
+    "youtube_ost_mv_short": "https://www.youtube.com/shorts/_7BttG03nqI",
+    "instagram_ost_mv_reel": "https://www.instagram.com/eveskyai/reel/DhHvM3aKDjK/",
+    "tiktok_ost_mv_4min": "https://www.tiktok.com/@evesky119/video/7720905887967169813",
+    "daum_cafe_ost_mv_post": "https://m.cafe.daum.net/eveskymusic/Mtni/12"
   },
   "realtime_youtube_stats": {
     "main_mv": {
